@@ -1,0 +1,192 @@
+BACKUP ~ImproveKit\backup~                                       // Backup directory
+AUTHOR ~ancientsteel@hotmail.com~                                // Author's e-mail address
+LANGUAGE ~Chinese(Simplified)~ ~chs~ ~ImproveKit\chs\setup.tra~  // Chinese(Simplified)
+
+//****************************
+//   必要技能和法术
+//****************************
+BEGIN @100
+COPY ~ImproveKit\adoneat.spl~ ~override\adoneat.spl~  //攻击次数+1
+COPY ~ImproveKit\adonver.spl~ ~override\adonver.spl~  //施法速度+3
+COPY ~ImproveKit\impr001.spl~ ~override\impr001.spl~  //牧师额外法术位
+COPY ~ImproveKit\impr002.spl~ ~override\impr002.spl~
+COPY ~ImproveKit\impr003.spl~ ~override\impr003.spl~
+COPY ~ImproveKit\impr004.spl~ ~override\impr004.spl~
+COPY ~ImproveKit\impr005.spl~ ~override\impr005.spl~
+COPY ~ImproveKit\impr006.spl~ ~override\impr006.spl~
+COPY ~ImproveKit\impr007.spl~ ~override\impr007.spl~
+COPY ~ImproveKit\imrn301.spl~ ~override\imrn301.spl~  // 潜行者法术改特技(spra301.spl)
+COPY ~ImproveKit\imrn302.spl~ ~override\imrn302.spl~
+COPY ~ImproveKit\imrn303.spl~ ~override\imrn303.spl~
+COPY ~ImproveKit\imrn304.spl~ ~override\imrn304.spl~
+COPY ~ImproveKit\imrn305.spl~ ~override\imrn305.spl~
+COPY ~ImproveKit\imrn306.spl~ ~override\imrn306.spl~
+COPY ~ImproveKit\impa508.spl~ ~override\impa508.spl~  // 混乱命令(sppr508.spl)
+COPY ~ImproveKit\imdr916.spl~ ~override\imdr916.spl~  // 变身异形(spwi916.spl)
+//****************************
+//   Thief Kit - 职业杀手
+//****************************
+BEGIN @001 // ImproveTH Kit
+ADD_KIT
+~ImproveTH~                                                                                                        //ImproveTH
+~ImproveTH              1           1           1           1           1           0           0           0~     //clasweap.2da
+~ImproveTH  0 2 0 0 2 0 0 2 0 2 2 0 0 2 2 2 0 2 0 0 0 0 2 2 0 2 2 2 2 2 2 3 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5~ //weapprof.2da
+~ImproveTH              10      10      10      10      10      10~                                                //abclasrq.2da
+~ImproveTH              0       0       0       0       0       0~                                                 //abclsmod.2da
+~ImproveTH              10      10      10      10      10      10~                                                //abdcdsrq.2da
+~ImproveTH              10      10      10      10      10      10~                                                //abdcscrq.2da
+~ImproveTH              0       1       1       1       1       1       1       1       1~                         //alignmnt.2da
+~ImproveTH              1       1       1       1       1       1~                                                 //dualclas.2da
+~ImproveKit\ImprTH.2da~                                                                                            //skill
+~K_T_D K_T_E K_T_G K_T_H K_T_HE K_T_HL K_T_HO~                                                                                  //race
+~0x00004000 4~                                                                                                     //unusable
+~ITH~                                                                                                              //High Level Ability
+~* * HELM20 BAG20 RING31 RING35 CLCK06 BOOT01 AMUL19 BRAC17 BELT07 AROW04,40 AROW05,40 AROW09,40 POTN10,5 POTN52,5 POTN36,5 SW1H45 DART03,40 DAGG12~
+SAY @002
+SAY @003
+SAY @004
+COPY ~ImproveKit\LUITH.2da~ ~override\LUITH.2da~      // high level ability
+
+//****************************
+//   Fighter Kit - 战术大师
+//****************************
+BEGIN @005 // ImproveFI Kit
+ADD_KIT
+~ImproveFI~                                                                                                        //ImproveFI
+~ImproveFI              1           1           1           1           1           1           1           1~     //clasweap.2da
+~ImproveFI  5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 2 2 2 3 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5~ //weapprof.2da
+~ImproveFI              10      10      10      10      10      10~                                                //abclasrq.2da
+~ImproveFI              0       0       0       0       0       0~                                                 //abclsmod.2da
+~ImproveFI              10      10      10      10      10      10~                                                //abdcdsrq.2da
+~ImproveFI              10      10      10      10      10      10~                                                //abdcscrq.2da
+~ImproveFI              1       1       1       1       1       1       1       1       1~                         //alignmnt.2da
+~ImproveFI              1       1       1       1       1       1~                                                 //dualclas.2da
+~ImproveKit\ImprFI.2da~                                                                                            //skill
+~K_F_D K_F_E K_F_G K_F_H K_F_HE K_F_HL K_F_HO~                                                                                  //race
+~0x00004000 2~                                                                                                     //unusable
+~IFI~                                                                                                              //High Level Ability
+~* * HELM20 BAG20 RING31 RING35 CLCK06 BOOT01 AMUL19 BRAC17 BELT07 AROW04,40 AROW05,40 AROW09,40 POTN10,5 POTN52,5 POTN36,5 SW1H45 DART03,40 DAGG12~
+SAY @006
+SAY @007
+SAY @008
+COPY ~ImproveKit\LUIFI.2da~ ~override\LUIFI.2da~      // high level ability
+
+//****************************
+//   Paladin Kit - 裁决者
+//****************************
+BEGIN @009 // ImprovePA Kit
+ADD_KIT
+~ImprovePA~                                                                                                        //ImprovePA
+~ImprovePA              1           1           1           1           1           1           1           1~     //clasweap.2da
+~ImprovePA  2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 3 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5~ //weapprof.2da
+~ImprovePA              10      10      10      10      10      10~                                                //abclasrq.2da
+~ImprovePA              0       0       0       0       0       0~                                                 //abclsmod.2da
+~ImprovePA              10      10      10      10      10      10~                                                //abdcdsrq.2da
+~ImprovePA              10      10      10      10      10      10~                                                //abdcscrq.2da
+~ImprovePA              1       0       0       0       0       0       0       0       0~                         //alignmnt.2da
+~ImprovePA              1       1       1       1       1       1~                                                 //dualclas.2da
+~ImproveKit\ImprPA.2da~                                                                                            //skill
+~K_P_D K_P_E K_P_G K_P_H K_P_HE K_P_HL K_P_HO~                                                                                                            //race
+~0x00004000 6~                                                                                                     //unusable
+~IPA~                                                                                                              //High Level Ability
+~* * HELM20 BAG20 RING31 RING35 CLCK06 BOOT01 AMUL19 BRAC17 BELT07 AROW04,40 AROW05,40 AROW09,40 POTN10,5 POTN52,5 POTN36,5 SW1H45 DART03,40 DAGG12~
+SAY @010
+SAY @011
+SAY @012
+COPY ~ImproveKit\LUIPA.2da~ ~override\LUIPA.2da~      // high level ability
+
+//****************************
+//   Ranger Kit - 丛林密语
+//****************************
+BEGIN @013 // ImproveRN Kit
+ADD_KIT
+~ImproveRN~                                                                                                        //ImproveRN
+~ImproveRN              1           1           1           1           1           1           1           1~     //clasweap.2da
+~ImproveRN  2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 5 5 5 5 5 2 2 2 3 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5~ //weapprof.2da
+~ImproveRN              10      10      10      10      10      10~                                                //abclasrq.2da
+~ImproveRN              0       0       0       0       0       0~                                                 //abclsmod.2da
+~ImproveRN              10      10      10      10      10      10~                                                //abdcdsrq.2da
+~ImproveRN              10      10      10      10      10      10~                                                //abdcscrq.2da
+~ImproveRN              1       0       0       1       0       0       1       0       0~                         //alignmnt.2da
+~ImproveRN              1       1       1       1       1       1~                                                 //dualclas.2da
+~ImproveKit\ImprRN.2da~                                                                                            //skill
+~K_R_D K_R_E K_R_G K_R_H K_R_HE K_R_HL K_R_HO~                                                                     //race
+~0x00004000 12~                                                                                                    //unusable
+~IRN~                                                                                                              //High Level Ability
+~* * HELM20 BAG20 RING31 RING35 CLCK06 BOOT01 AMUL19 BRAC17 BELT07 AROW04,40 AROW05,40 AROW09,40 POTN10,5 POTN52,5 POTN36,5 SW1H45 DART03,40 DAGG12~
+SAY @014
+SAY @015
+SAY @016
+COPY ~ImproveKit\LUIRN.2da~ ~override\LUIRN.2da~      // high level ability
+
+//****************************
+//   CLERIC Kit - 莎尔牧师
+//****************************
+BEGIN @017 // ImprovePR Kit
+ADD_KIT
+~ImprovePR~                                                                                                        //ImprovePR
+~ImprovePR              0           0           1           1           0           1           0           0~     //clasweap.2da
+~ImprovePR  0 0 0 0 1 1 0 1 0 0 0 0 0 0 0 0 1 1 0 0 1 1 1 0 0 0 0 1 2 2 2 3 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5~ //weapprof.2da
+~ImprovePR              10      10      10      10      10      10~                                                //abclasrq.2da
+~ImprovePR              0       0       0       0       0       0~                                                 //abclsmod.2da
+~ImprovePR              10      10      10      10      10      10~                                                //abdcdsrq.2da
+~ImprovePR              10      10      10      10      10      10~                                                //abdcscrq.2da
+~ImprovePR              0       0       0       1       1       1       1       1       1~                         //alignmnt.2da
+~ImprovePR              1       1       1       1       1       1~                                                 //dualclas.2da
+~ImproveKit\ImprPR.2da~                                                                                            //skill
+~K_C_D K_C_E K_C_G K_C_H K_C_HE K_C_HL K_C_HO~                                                                     //race
+~0x00004000 3~                                                                                                     //unusable
+~IPR~                                                                                                              //High Level Ability
+~* * HELM20 BAG20 RING31 RING35 CLCK06 BOOT01 AMUL19 BRAC17 BELT07 AROW04,40 AROW05,40 AROW09,40 POTN10,5 POTN52,5 POTN36,5 SW1H45 DART03,40 DAGG12~
+SAY @018
+SAY @019
+SAY @020
+COPY ~ImproveKit\LUIPA.2da~ ~override\LUIPA.2da~      // high level ability
+
+//****************************
+//   Bard Kit - 竖琴手斥候
+//****************************
+BEGIN @021 // ImproveBD Kit
+ADD_KIT
+~ImproveBD~                                                                                                        //ImproveTH
+~ImproveBD              1           1           1           1           1           1           1           1~       //clasweap.2da
+~ImproveBD  1 2 1 1 2 1 1 2 1 2 2 1 1 2 2 2 1 2 1 1 1 1 2 2 1 2 2 2 2 2 2 3 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5~ //weapprof.2da
+~ImproveBD              10      10      10      10      10      10~                                                //abclasrq.2da
+~ImproveBD              0       0       0       0       0       0~                                                 //abclsmod.2da
+~ImproveBD              10      10      10      10      10      10~                                                //abdcdsrq.2da
+~ImproveBD              10      10      10      10      10      10~                                                //abdcscrq.2da
+~ImproveBD              0       1       0       1       1       1       0       1       0~                         //alignmnt.2da
+~ImproveBD              1       1       1       1       1       1~                                                 //dualclas.2da
+~ImproveKit\ImprBD.2da~                                                                                            //skill
+~K_B_D K_B_E K_B_G K_B_H K_B_HE K_B_HL K_B_HO~                                                                     //race
+~0x00004000 5~                                                                                                     //unusable
+~IBD~                                                                                                              //High Level Ability
+~* * HELM20 BAG20 RING31 RING35 CLCK06 BOOT01 AMUL19 BRAC17 BELT07 AROW04,40 AROW05,40 AROW09,40 POTN10,5 POTN52,5 POTN36,5 SW1H45 DART03,40 DAGG12~
+SAY @022
+SAY @023
+SAY @024
+COPY ~ImproveKit\LUIBD.2da~ ~override\LUIBD.2da~      // high level ability
+
+//****************************
+//   Druid Kit - 荆棘长矛
+//****************************
+BEGIN @025 // ImproveDR Kit
+ADD_KIT
+~ImproveDR~                                                                                                        //ImproveTH
+~ImproveDR              1           0           1           1           0           0           0           1~     //clasweap.2da
+~ImproveDR  0 2 0 0 2 0 0 2 0 2 2 0 0 2 2 2 0 2 0 0 0 0 2 2 0 2 2 2 2 2 2 3 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5~ //weapprof.2da
+~ImproveDR              10      10      10      10      10      10~                                                //abclasrq.2da
+~ImproveDR              0       0       0       0       0       0~                                                 //abclsmod.2da
+~ImproveDR              10      10      10      10      10      10~                                                //abdcdsrq.2da
+~ImproveDR              10      10      10      10      10      10~                                                //abdcscrq.2da
+~ImproveDR              0       0       0       0       1       0       0       0       0~                         //alignmnt.2da
+~ImproveDR              1       1       1       1       1       1~                                                 //dualclas.2da
+~ImproveKit\ImprDR.2da~                                                                                            //skill
+~K_D_D K_D_E K_D_G K_D_H K_D_HE K_D_HL K_D_HO~                                                                     //race
+~0x00004000 11~                                                                                                    //unusable
+~IDR~                                                                                                              //High Level Ability
+~* * HELM20 BAG20 RING31 RING35 CLCK06 BOOT01 AMUL19 BRAC17 BELT07 AROW04,40 AROW05,40 AROW09,40 POTN10,5 POTN52,5 POTN36,5 SW1H45 DART03,40 DAGG12~
+SAY @026
+SAY @027
+SAY @028
+COPY ~ImproveKit\LUIDR.2da~ ~override\LUIDR.2da~      // high level ability
